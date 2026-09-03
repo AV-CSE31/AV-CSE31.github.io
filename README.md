@@ -1,97 +1,99 @@
 # AV-CSE31.github.io
 
-Personal portfolio for **Ashish Vishwakarma** — a hand-built static site, no framework,
-no build step. Drop it on GitHub Pages and it runs.
+Personal site for **Ashish Vishwakarma**. A single static page — no framework, no build
+step, and no JavaScript at all.
 
-**Live (once Pages is enabled):** https://av-cse31.github.io
+**Live:** https://av-cse31.github.io
 
 ---
 
-## What's here
+## Contents
 
 ```
-index.html              the whole site — one page, five sections
-assets/css/style.css    design tokens + all styling (dark & light themes)
-assets/js/main.js       scroll progress, scrollspy, reveals, project filter, theme toggle
-assets/fonts/           self-hosted Instrument Serif, Archivo, IBM Plex Mono (woff2)
+index.html              the whole page
+assets/css/style.css    ~200 lines: tokens, document layout, print rules
+assets/fonts/           self-hosted Source Serif 4 and IBM Plex Mono (woff2)
 assets/img/favicon.svg
 robots.txt / sitemap.xml / .nojekyll
 ```
 
-No dependencies. No `npm install`. Nothing to compile.
+Nothing to install, nothing to compile.
 
-## Design
+## Design notes
 
-An "assurance console" — the visual language borrows from the work itself: a hairline
-grid, instrument typography, and a signal palette taken straight from a fail-closed
-decision algebra (`ALLOW` green / `HOLD` amber / `DENY` red).
+Set as a technical document rather than a landing page: one column of text with a
+metadata rail beside it, and nothing that moves.
 
-- **Instrument Serif** for the display type, **Archivo** for body, **IBM Plex Mono** for
-  labels and metadata. All self-hosted — no third-party request at runtime, no FOUT.
-- Dark by default, light theme available; follows the OS until the visitor picks one,
-  then remembers it in `localStorage`.
-- Respects `prefers-reduced-motion`. Has a print stylesheet.
-- Zero console errors; no horizontal overflow from 390px to 1440px.
+- **Source Serif 4** for text, **IBM Plex Mono** for metadata and labels. Self-hosted,
+  so the page makes no third-party request.
+- Light and dark palettes via `prefers-color-scheme`. No theme toggle, because that
+  would need JavaScript for a preference the browser already knows.
+- Prose is held to a ~68-character measure. Metadata uses tabular figures so the rail
+  columns line up.
+- The print stylesheet expands link URLs after their text, so a printed copy stays useful.
+- No JavaScript means no scroll effects, no reveal animations, and no way for the page
+  to break with a script error.
 
-## Publishing to GitHub Pages
+## Publishing
 
-1. Merge this branch into `main`.
-2. **Settings → Pages → Source: Deploy from a branch → `main` / `/ (root)`.**
-3. Give it a minute. It's live at `https://av-cse31.github.io`.
+Already deployed. GitHub Pages serves `main` from the repository root; pushing to `main`
+redeploys automatically, usually within a minute.
 
-Because the repo is named `<username>.github.io`, it serves at the bare domain — no
-project subpath, no `base` config to set.
+Because the repo is named `<username>.github.io`, it serves at the bare domain with no
+project subpath.
 
-### Custom domain (optional)
+### Custom domain
 
 Add a `CNAME` file at the repo root containing just the domain, point a `CNAME` DNS
-record at `av-cse31.github.io`, then tick "Enforce HTTPS" in Settings → Pages.
+record at `av-cse31.github.io`, then enable "Enforce HTTPS" under Settings → Pages.
 
 ## Editing
 
 ### Add a project
 
-In `index.html`, find `<div class="projects" id="projects">`. Copy any
-`<article class="project">` block and edit it. The pieces that matter:
+Copy any `<article class="entry">` block inside `<section id="work">`. Each has two parts:
 
 ```html
-<article class="project" data-tags="agents verification" data-reveal>
-  <span class="project__no serif">08</span>          <!-- running index -->
-  ...
-  <p class="chips mono"><span>Tech</span>...</p>      <!-- stack chips -->
-  <p class="project__metrics mono">...</p>            <!-- right-hand column -->
-  <a class="project__link" href="...">Source <i>↗</i></a>
+<article class="entry">
+  <div class="entry__rail">          <!-- year, then a short facts list -->
+    <p class="mono">2026</p>
+    <dl class="facts mono">
+      <div><dt>Language</dt><dd>Python</dd></div>
+    </dl>
+  </div>
+  <div class="entry__body">          <!-- title, one-line summary, prose, links -->
+    <h3>Name</h3>
+    <p class="entry__sub">One sentence on what it is.</p>
+    <p>…</p>
+    <p class="entry__links"><a href="…">Source</a></p>
+  </div>
 </article>
 ```
 
-`data-tags` drives the filter bar. Valid tags: `agents`, `verification`, `security`,
-`research`, `systems`. To add a new one, add a matching
-`<button class="filter__btn" data-filter="yourtag">` to the filter row — the JS picks it
-up automatically.
+Keep fact values short — roughly 18 characters, or they wrap in the rail.
 
-### Change the colours
+### Change the palette
 
-Everything lives in the token blocks at the top of `assets/css/style.css`:
-`:root { … }` for dark, `:root[data-theme="light"] { … }` for light. Change `--allow`
-and the accent follows across the whole site.
+All colours are custom properties in the two token blocks at the top of `style.css`:
+`:root` for light, the `prefers-color-scheme: dark` block for dark. Change a value in
+both and it propagates everywhere.
 
-### Swap a font
+### Swap a typeface
 
-Fonts are self-hosted in `assets/fonts/`. Replace the `.woff2` files and the matching
-`@font-face` rules in `assets/fonts/fonts.css`, then update `--sans` / `--serif` /
-`--mono` in `style.css`.
+Replace the `.woff2` files in `assets/fonts/`, update the matching `@font-face` rules in
+`assets/fonts/fonts.css`, then change `--serif` or `--mono` in `style.css`.
 
-## Before you publish — details worth confirming
+## Unverified details
 
-A few facts were assembled from public sources rather than supplied directly. Search
-`index.html` for `EDIT:` comments. Specifically:
+Three facts came from public sources rather than from Ashish directly. They are marked
+with `EDIT:` comments in `index.html`:
 
-- **SigmaRed start year** — the trajectory entry currently shows no date range.
-- **LinkedIn URL** — verify the slug in the contact section points at the right profile.
-- **M.Tech dates (2018–2020)** and the degree description.
+- **SigmaRed start year** — the experience entry currently shows no date range.
+- **LinkedIn URL** — confirm the slug points at the right profile.
+- **M.Tech dates (2018–2020)** and the specialisation.
 
-Everything else — repository names, licences, line counts, test counts, the PyPI
-package — was counted from the repositories themselves.
+Everything else — repository names, licences, test counts, the PyPI package — was read
+from the repositories themselves.
 
 ## Local preview
 

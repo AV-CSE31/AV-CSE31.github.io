@@ -1,39 +1,25 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ashish Vishwakarma — Verification Infrastructure for AI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashish Vishwakarma — Data Scientist / AI Engineer</title>
 
-<meta name="description" content="Ashish Vishwakarma builds verification infrastructure for AI: deterministic assurance for autonomous agents, adversarial robustness, and bias, drift and outlier detection for regulated industries.">
+<meta name="description" content="Ashish Vishwakarma — Data Scientist and AI Engineer at SigmaRed Technologies. Adversarial robustness, bias and drift detection for AI in regulated industries, and open-source verification infrastructure for autonomous agents.">
 <meta name="author" content="Ashish Vishwakarma">
 <link rel="canonical" href="https://av-cse31.github.io/">
 
-<meta property="og:type" content="website">
+<meta property="og:type" content="profile">
 <meta property="og:url" content="https://av-cse31.github.io/">
-<meta property="og:title" content="Ashish Vishwakarma — Verification Infrastructure for AI">
-<meta property="og:description" content="Deterministic assurance for autonomous agents. Adversarial robustness, bias and drift detection for AI in regulated industries.">
+<meta property="og:title" content="Ashish Vishwakarma — Data Scientist / AI Engineer">
+<meta property="og:description" content="Adversarial robustness, bias and drift detection for AI in regulated industries. Open-source verification infrastructure for autonomous agents.">
 <meta property="og:image" content="https://avatars.githubusercontent.com/u/22392264?v=4">
 <meta name="twitter:card" content="summary">
 
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-
-<link rel="preload" href="assets/fonts/instrument-serif-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/source-serif-4-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <link rel="stylesheet" href="assets/css/style.css">
-
-<script>
-  /* Set theme before first paint to avoid a flash. */
-  (function () {
-    try {
-      var saved = localStorage.getItem('theme');
-      var prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
-      document.documentElement.setAttribute('theme-source', saved ? 'user' : 'system');
-      document.documentElement.setAttribute('data-theme', saved || (prefersLight ? 'light' : 'dark'));
-    } catch (e) { /* storage blocked — keep the dark default */ }
-  })();
-</script>
 
 <script type="application/ld+json">
 {
@@ -53,517 +39,288 @@
 </head>
 
 <body>
-<div class="scanline-progress" aria-hidden="true"><i id="progressBar"></i></div>
-<div class="grain" aria-hidden="true"></div>
-<div class="rule-grid" aria-hidden="true"></div>
+<a class="skip" href="#work">Skip to selected work</a>
 
-<a class="skip" href="#work">Skip to work</a>
+<div class="page">
 
-<!-- ═══════════════════════════ NAV ═══════════════════════════ -->
-<header class="nav" id="nav">
-  <a class="nav__mark" href="#top" aria-label="Home">
-    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 33.5 L27 46 L50 19"/></svg>
-    <span>A/V</span>
-  </a>
-  <nav class="nav__links" aria-label="Sections">
-    <a href="#focus"><em>01</em> Focus</a>
-    <a href="#work"><em>02</em> Work</a>
-    <a href="#path"><em>03</em> Trajectory</a>
-    <a href="#contact"><em>04</em> Contact</a>
-  </nav>
-  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme">
-    <span class="theme-toggle__track"><span class="theme-toggle__knob"></span></span>
-    <span class="theme-toggle__label mono">DARK</span>
-  </button>
-</header>
-
-<main id="top">
-
-<!-- ═══════════════════════════ HERO ═══════════════════════════ -->
-<section class="hero">
-  <div class="wrap">
-    <p class="status" data-reveal>
-      <span class="status__dot"></span>
-      <span class="mono">OPEN TO WORK</span>
-      <span class="status__sep">/</span>
-      <span class="mono">JAUNPUR, IN — REMOTE</span>
+  <header class="masthead">
+    <h1>Ashish Vishwakarma</h1>
+    <p class="masthead__role">
+      Data Scientist / AI Engineer at
+      <a href="https://www.sigmared.ai/" rel="noopener noreferrer" target="_blank">SigmaRed Technologies</a>
     </p>
-
-    <h1 class="display" data-reveal data-reveal-delay="1">
-      <span>Ashish</span>
-      <span class="display__last">Vishwakarma<i class="display__cursor" aria-hidden="true"></i></span>
-    </h1>
-
-    <p class="hero__role mono" data-reveal data-reveal-delay="2">
-      DATA SCIENTIST <span class="dim">·</span> AI ENGINEER
-      <span class="dim">@</span>
-      <a href="https://www.sigmared.ai/" target="_blank" rel="noopener noreferrer">SIGMARED</a>
-    </p>
-  </div>
-
-  <div class="wrap hero__grid">
-    <div class="hero__lede">
-      <p class="hero__thesis" data-reveal data-reveal-delay="3">
-        My work keeps circling one question: <em>can this output be trusted?</em>
-        In practice that has meant adversarial robustness, bias and drift detection
-        for AI in regulated industries — and lately, deterministic verification
-        infrastructure that decides whether an autonomous agent's action is allowed
-        to happen at all.
-      </p>
-
-      <div class="hero__cta" data-reveal data-reveal-delay="4">
-        <a class="btn btn--solid" href="#work">Selected work <i>→</i></a>
-        <a class="btn" href="https://github.com/AV-CSE31" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a class="btn" href="mailto:ashishvish1994@gmail.com">Email</a>
-      </div>
-    </div>
-
-    <!-- The signature: a live assurance readout, the exact loop Veridian implements -->
-    <aside class="readout" data-reveal data-reveal-delay="3" aria-label="Illustration of a verification pipeline">
-      <div class="readout__bar">
-        <span class="mono">assurance.trace</span>
-        <span class="mono dim">ed25519 · single-use</span>
-      </div>
-      <div class="readout__body" aria-hidden="true">
-        <div class="readout__sweep"></div>
-
-        <div class="trace" style="--i:0">
-          <span class="trace__k mono">PROPOSAL</span>
-          <span class="trace__v mono">transfer.execute · 12,500,000 USD</span>
-          <span class="trace__s mono">normalized</span>
-        </div>
-        <div class="trace" style="--i:1">
-          <span class="trace__k mono">EVIDENCE</span>
-          <span class="trace__v mono">sanctions · funds · limits</span>
-          <span class="trace__s mono">authenticated</span>
-        </div>
-        <div class="trace" style="--i:2">
-          <span class="trace__k mono">SNAPSHOT</span>
-          <span class="trace__v mono">state + policy · immutable</span>
-          <span class="trace__s mono">bound</span>
-        </div>
-        <div class="trace" style="--i:3">
-          <span class="trace__k mono">CLAUSES</span>
-          <span class="trace__v mono">conservation · barrier · quorum</span>
-          <span class="trace__s mono">bounded</span>
-        </div>
-        <div class="trace trace--verdict" style="--i:4">
-          <span class="trace__k mono">VERDICT</span>
-          <span class="trace__v mono">signed permit issued</span>
-          <span class="verdict-chip mono">ALLOW</span>
-        </div>
-
-        <div class="readout__algebra">
-          <span class="chip chip--allow mono">ALLOW</span>
-          <span class="chip chip--hold mono">HOLD</span>
-          <span class="chip chip--deny mono">DENY</span>
-          <span class="mono dim readout__note">fail-closed decision algebra</span>
-        </div>
-      </div>
-    </aside>
-  </div>
-
-  <!-- hairline metrics strip -->
-  <div class="wrap">
-    <ul class="metrics" data-reveal>
-      <li><b>18</b><span class="mono">public repositories</span></li>
-      <li><b>34,401</b><span class="mono">lines in Veridian</span></li>
-      <li><b>89</b><span class="mono">test modules behind it</span></li>
-      <li><b>PyPI</b><span class="mono">veridian-ai · shipped</span></li>
+    <p class="masthead__meta mono">Jaunpur, India · Available for remote work</p>
+    <ul class="masthead__links">
+      <li><a href="mailto:ashishvish1994@gmail.com">ashishvish1994@gmail.com</a></li>
+      <li><a href="https://github.com/AV-CSE31" rel="noopener noreferrer" target="_blank">GitHub</a></li>
+      <!-- EDIT: confirm this LinkedIn slug is the correct profile. -->
+      <li><a href="https://www.linkedin.com/in/ashish-vishwakarma-aa594214a/" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
+      <li><a href="https://pypi.org/project/veridian-ai/" rel="noopener noreferrer" target="_blank">PyPI</a></li>
     </ul>
-  </div>
-</section>
+  </header>
 
-<!-- ═══════════════════════════ 01 · FOCUS ═══════════════════════════ -->
-<section id="focus" class="section">
-  <div class="wrap">
-    <header class="section__head" data-reveal>
-      <p class="section__no"><span class="serif">01</span> <span class="mono">FOCUS</span></p>
-      <h2 class="section__title">Three problems I keep coming back to.</h2>
-    </header>
+  <section class="summary">
+    <p>
+      I work on making machine learning systems verifiable. At SigmaRed that means
+      AI risk assessment for regulated industries: adversarial robustness testing,
+      bias and fairness analysis, drift and outlier detection, and model explainability.
+      Separately, I build open-source infrastructure for checking what an autonomous
+      agent is about to do before it does it.
+    </p>
+    <p>
+      My background is in adversarial machine learning (M.Tech, IIT Bhilai). Most of my
+      public code is Python — libraries, CLIs, and research code packaged so that
+      someone else can install it and reproduce the result.
+    </p>
+  </section>
 
-    <div class="pillars">
-      <article class="pillar" data-reveal data-reveal-delay="1">
-        <span class="pillar__no serif">i</span>
-        <h3>Agent assurance</h3>
-        <p>
-          An agent may <em>propose</em>; deterministic checks decide whether it may
-          <em>execute</em>. Signed proof bundles, single-use permits, replay-safe
-          effects, and a fail-closed <span class="mono">ALLOW / HOLD / DENY</span>
-          algebra — verification as an engineering primitive rather than a prompt.
-        </p>
-        <p class="pillar__tags mono">Ed25519 · WAL ledgers · outbox · MCP · LangGraph</p>
-      </article>
+  <!-- ══════════════════ SELECTED WORK ══════════════════ -->
+  <section id="work">
+    <h2 class="label mono">Selected work</h2>
 
-      <article class="pillar" data-reveal data-reveal-delay="2">
-        <span class="pillar__no serif">ii</span>
-        <h3>Adversarial &amp; responsible AI</h3>
-        <p>
-          Attacks first, defenses second. Robustness, bias, drift and outlier
-          detection for models that operate under regulation — where a wrong
-          decision has to be explainable to someone who did not write the code.
-        </p>
-        <p class="pillar__tags mono">FGSM · GAMO · XAI · fairness · EU AI Act</p>
-      </article>
-
-      <article class="pillar" data-reveal data-reveal-delay="3">
-        <span class="pillar__no serif">iii</span>
-        <h3>Research → production</h3>
-        <p>
-          Turning notebooks into things other people can run: typed packages,
-          pydantic-validated config, CLIs, deterministic seeding, MLflow tracking,
-          Docker images and a test suite that actually gates the merge.
-        </p>
-        <p class="pillar__tags mono">Python · FastAPI · mypy --strict · Docker · CI</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════ 02 · WORK ═══════════════════════════ -->
-<section id="work" class="section section--work">
-  <div class="wrap">
-    <header class="section__head" data-reveal>
-      <p class="section__no"><span class="serif">02</span> <span class="mono">SELECTED WORK</span></p>
-      <h2 class="section__title">Systems, not screenshots.</h2>
-      <p class="section__sub">
-        Everything below is public source with a licence, a test suite and a README.
-        Numbers are counted from the repositories themselves.
-      </p>
-    </header>
-
-    <!-- ── FEATURED ── -->
-    <article class="feature" data-reveal>
-      <div class="feature__head">
-        <div>
-          <p class="mono feature__kicker"><span class="serif feature__idx">01</span> <span class="star">★</span> FLAGSHIP · ACTIVE</p>
-          <h3 class="feature__title">Veridian</h3>
-          <p class="feature__tagline">The verification contract between an agent and the world.</p>
-        </div>
-        <div class="feature__badges">
-          <span class="badge mono">PyPI <b>veridian-ai</b></span>
-          <span class="badge mono">v0.4.0 · alpha</span>
-          <span class="badge mono">MIT</span>
-        </div>
+    <article class="entry">
+      <div class="entry__rail">
+        <p class="mono">2026 — present</p>
+        <dl class="facts mono">
+          <div><dt>Language</dt><dd>Python 3.11+</dd></div>
+          <div><dt>Licence</dt><dd>MIT</dd></div>
+          <div><dt>Tests</dt><dd>89 modules</dd></div>
+          <div><dt>Release</dt><dd>0.4.0 (alpha)</dd></div>
+        </dl>
       </div>
-
-      <div class="feature__body">
-        <div class="feature__copy">
-          <p>
-            A Python library that draws a narrow boundary around agent work. The agent
-            proposes an output or an action; deterministic clauses decide whether it may
-            be accepted or executed. On <span class="mono">ALLOW</span>, Veridian binds the
-            exact action, authorisation context, policy and state snapshot into a signed
-            single-use permit — and a <em>trusted executor</em>, not the agent, holds the
-            credentials, redeems the permit through a durable outbox and returns a signed
-            effect receipt.
-          </p>
-          <p>
-            Ships with protocol adapters for OpenAI Responses, MCP, LangGraph and Pydantic AI;
-            deterministic mathematics for conservation, barrier, perturbation and metamorphic
-            checks; synthetic banking and change-control packs; a CLI, a composite GitHub
-            Action and a container; plus a versioned adversarial, concurrency and
-            crash-recovery benchmark harness.
-          </p>
-
-          <ul class="feature__stats">
-            <li><b>34,401</b><span class="mono">Python LOC</span></li>
-            <li><b>89</b><span class="mono">test modules</span></li>
-            <li><b>210</b><span class="mono">tracked files</span></li>
-            <li><b>85%+</b><span class="mono">coverage gate</span></li>
-          </ul>
-        </div>
-
-        <figure class="flow" aria-label="Veridian trust flow">
-          <figcaption class="mono">core trust flow</figcaption>
-          <pre class="mono">agent proposal
-  ├─ protocol normalization
-  ├─ authenticated evidence
-  ├─ immutable state + policy snapshot
-  ├─ deterministic clauses
-  ▼
-<b class="fl-allow">ALLOW</b> · <b class="fl-hold">HOLD</b> · <b class="fl-deny">DENY</b>
-  ▼
-  ├─ signed one-use permit
-  ├─ credential-holding executor
-  ├─ durable outbox
-  ▼
-signed effect receipt</pre>
-        </figure>
-      </div>
-
-      <div class="feature__foot">
-        <p class="chips mono">
-          <span>Python 3.11+</span><span>Ed25519</span><span>SQLite WAL</span>
-          <span>JSON Schema</span><span>mypy --strict</span><span>Docker</span>
-          <span>GitHub Action</span>
+      <div class="entry__body">
+        <h3>Veridian</h3>
+        <p class="entry__sub">Deterministic verification and replay-safe effects for AI agents.</p>
+        <p>
+          A Python library that puts deterministic checks between an agent and the actions it
+          wants to take. The agent proposes an output or an action; registered verifiers decide
+          whether it can be accepted or executed. When a proposal is allowed, the exact action,
+          authorisation context, policy and state snapshot are bound into an Ed25519-signed
+          single-use permit. A separate executor that holds the credentials redeems that permit
+          through a transactional outbox and returns a signed receipt, so a retried request
+          produces one economic effect rather than two.
         </p>
-        <p class="feature__links">
-          <a href="https://github.com/AV-CSE31/veridian" target="_blank" rel="noopener noreferrer">Source <i>↗</i></a>
-          <a href="https://pypi.org/project/veridian-ai/" target="_blank" rel="noopener noreferrer">PyPI <i>↗</i></a>
+        <p>
+          Includes protocol adapters for OpenAI Responses, MCP, LangGraph and Pydantic AI; a
+          crash-recoverable write-ahead ledger; invariant, perturbation and metamorphic check
+          families; a CLI, a composite GitHub Action and a container image; and a versioned
+          benchmark harness covering adversarial, concurrency and crash-recovery cases.
+        </p>
+        <p class="entry__links">
+          <a href="https://github.com/AV-CSE31/veridian" rel="noopener noreferrer" target="_blank">Source</a>
+          <a href="https://pypi.org/project/veridian-ai/" rel="noopener noreferrer" target="_blank">PyPI: veridian-ai</a>
         </p>
       </div>
     </article>
 
-    <!-- ── FILTER ── -->
-    <div class="filter" data-reveal role="group" aria-label="Filter projects by topic">
-      <span class="filter__label mono">FILTER</span>
-      <button class="filter__btn is-active mono" data-filter="all" type="button">All</button>
-      <button class="filter__btn mono" data-filter="agents" type="button">Agents</button>
-      <button class="filter__btn mono" data-filter="verification" type="button">Verification</button>
-      <button class="filter__btn mono" data-filter="security" type="button">Security</button>
-      <button class="filter__btn mono" data-filter="research" type="button">Research</button>
-      <button class="filter__btn mono" data-filter="systems" type="button">Systems</button>
-    </div>
+    <article class="entry">
+      <div class="entry__rail">
+        <p class="mono">2026</p>
+        <dl class="facts mono">
+          <div><dt>Stack</dt><dd>FastAPI, LangGraph</dd></div>
+          <div><dt>Frontend</dt><dd>Next.js</dd></div>
+          <div><dt>Deploy</dt><dd>Docker Compose</dd></div>
+        </dl>
+      </div>
+      <div class="entry__body">
+        <h3>Sovereign-Mind</h3>
+        <p class="entry__sub">A local-first private AI assistant with zero-knowledge storage.</p>
+        <p>
+          Conversation data stays on the user's machine. Records are sealed with AES-256-GCM
+          under an Argon2id-derived key. Personal data is detected with Microsoft Presidio and
+          removed before any request leaves the device, then restored in the response, with the
+          gateway failing closed when detection is uncertain.
+        </p>
+        <p>
+          Retrieval combines dense search over ChromaDB with BM25, fused by reciprocal rank and
+          reranked by a cross-encoder, plus a knowledge-graph path for multi-hop questions.
+          Access is recorded in a hash-chained audit log with report generation for EU AI Act
+          and SOC 2 review.
+        </p>
+        <p class="entry__links">
+          <a href="https://github.com/AV-CSE31/sovereign-mind" rel="noopener noreferrer" target="_blank">Source</a>
+        </p>
+      </div>
+    </article>
 
-    <!-- ── PROJECT ROWS ──────────────────────────────────────────────
-         To add a project: copy one <article class="project"> block,
-         update data-tags, the index number, the copy and the links.   -->
-    <div class="projects" id="projects">
+    <article class="entry">
+      <div class="entry__rail">
+        <p class="mono">2026</p>
+        <dl class="facts mono">
+          <div><dt>Language</dt><dd>Python, stdlib</dd></div>
+          <div><dt>Licence</dt><dd>MIT</dd></div>
+          <div><dt>Output</dt><dd>SARIF</dd></div>
+        </dl>
+      </div>
+      <div class="entry__body">
+        <h3>LoopRight</h3>
+        <p class="entry__sub">An Agent Skill for writing loops that terminate.</p>
+        <p>
+          Portable across Codex, Claude Code and other Agent Skills-compatible tools. It asks for
+          an explicit contract on each loop: what measurably improves per iteration, what has to
+          stay invariant, what bounds the iteration and time budget, and what evidence indicates
+          completion.
+        </p>
+        <p>
+          Ships a static risk scanner that emits SARIF for code-scanning tools, a pre-commit hook,
+          a catalogue of loop patterns with their failure modes, and a deterministic benchmark
+          reporting precision and recall over labelled safe and unsafe fixtures.
+        </p>
+        <p class="entry__links">
+          <a href="https://github.com/AV-CSE31/loopright" rel="noopener noreferrer" target="_blank">Source</a>
+        </p>
+      </div>
+    </article>
 
-      <article class="project" data-tags="agents security systems" data-reveal>
-        <span class="project__no serif">02</span>
-        <div class="project__main">
-          <h3>Sovereign&#8209;Mind <span class="project__year mono">2026</span></h3>
-          <p class="project__thesis">
-            A local-first private AI assistant: zero-knowledge storage married to agentic
-            reasoning. Conversations are sealed with Argon2id + AES-256-GCM envelope
-            encryption, PII is detected and stripped before any cloud call and rehydrated
-            in the response, and every access leaves a SHA-256 audit chain that proves
-            what happened without exposing what was said.
-          </p>
-          <p class="chips mono">
-            <span>FastAPI</span><span>LangGraph</span><span>ChromaDB + BM25</span>
-            <span>RRF + FlashRank</span><span>GraphRAG</span><span>Presidio</span>
-            <span>Next.js 16</span><span>Docker Compose</span>
-          </p>
-        </div>
-        <div class="project__side">
-          <p class="project__metrics mono"><b>9.4k</b> LOC · <b>4</b> modules · EU AI Act / SOC 2 reporting</p>
-          <a class="project__link" href="https://github.com/AV-CSE31/sovereign-mind" target="_blank" rel="noopener noreferrer">Source <i>↗</i></a>
-        </div>
-      </article>
+    <article class="entry">
+      <div class="entry__rail">
+        <p class="mono">2026</p>
+        <dl class="facts mono">
+          <div><dt>Language</dt><dd>Python</dd></div>
+          <div><dt>Index</dt><dd>SQLite FTS5</dd></div>
+          <div><dt>Interface</dt><dd>MCP server</dd></div>
+        </dl>
+      </div>
+      <div class="entry__body">
+        <h3>Atlas</h3>
+        <p class="entry__sub">An agentic knowledge compiler.</p>
+        <p>
+          Compiles a directory of raw documents into an interlinked markdown wiki, treating the
+          language model as a compiler rather than a retriever. Sources are chunked and diffed by
+          SHA-256, so unchanged input is not recompiled on the next run.
+        </p>
+        <p>
+          The resulting wiki is indexed with SQLite FTS5 BM25 alongside vector KNN, fused by
+          reciprocal rank. Articles carry a decay score combining importance with time since last
+          reference, and are archived once they fall below threshold. Exposed over MCP, so it
+          plugs into an editor or desktop client directly.
+        </p>
+        <p class="entry__links">
+          <a href="https://github.com/AV-CSE31/atlas" rel="noopener noreferrer" target="_blank">Source</a>
+        </p>
+      </div>
+    </article>
 
-      <article class="project" data-tags="agents verification" data-reveal>
-        <span class="project__no serif">03</span>
-        <div class="project__main">
-          <h3>LoopRight <span class="project__year mono">2026</span></h3>
-          <p class="project__thesis">
-            A portable Agent Skill for Codex, Claude Code and compatible agents that turns
-            "just retry" and "keep polling" into an explicit contract: what must improve each
-            iteration, what must never change, what budget bounds it, and what evidence
-            proves completion. Ships a risk scanner that emits SARIF, a pre-commit hook, and
-            a deterministic benchmark reporting precision and recall over safe/unsafe fixtures.
-          </p>
-          <p class="chips mono">
-            <span>Agent Skills</span><span>SARIF</span><span>pre-commit</span>
-            <span>stdlib-only Python</span><span>llms.txt</span>
-          </p>
-        </div>
-        <div class="project__side">
-          <p class="project__metrics mono"><b>74</b> files · <b>9</b> loop patterns catalogued</p>
-          <a class="project__link" href="https://github.com/AV-CSE31/loopright" target="_blank" rel="noopener noreferrer">Source <i>↗</i></a>
-        </div>
-      </article>
+    <article class="entry">
+      <div class="entry__rail">
+        <p class="mono">2026</p>
+        <dl class="facts mono">
+          <div><dt>Dataset</dt><dd>UNSW-NB15</dd></div>
+          <div><dt>Tests</dt><dd>49 cases</dd></div>
+          <div><dt>Tracking</dt><dd>MLflow</dd></div>
+        </dl>
+      </div>
+      <div class="entry__body">
+        <h3>GAMO-NIDS</h3>
+        <p class="entry__sub">Class-imbalanced intrusion detection on UNSW-NB15.</p>
+        <p>
+          Research code for a setting where the attack classes that matter most are a fraction of
+          a percent of traffic. Fuzzy c-means clustering reduces redundancy in the majority class,
+          a modified GAMO generator synthesises minority samples on the learned data manifold, and
+          a Double DQN classifies with penalties weighted by attack severity.
+        </p>
+        <p>
+          Packaged rather than left as notebooks: a CLI, pydantic-validated configuration,
+          deterministic seeding across NumPy, TensorFlow and PyTorch, MLflow tracking, and a
+          Docker image. Reports average class-specific accuracy and G-mean rather than raw accuracy.
+        </p>
+        <p class="entry__links">
+          <a href="https://github.com/AV-CSE31/gamo-nids" rel="noopener noreferrer" target="_blank">Source</a>
+        </p>
+      </div>
+    </article>
 
-      <article class="project" data-tags="agents systems" data-reveal>
-        <span class="project__no serif">04</span>
-        <div class="project__main">
-          <h3>Project Atlas <span class="project__year mono">2026</span></h3>
-          <p class="project__thesis">
-            An agentic knowledge compiler built on a simple bet — that an LLM is more
-            valuable as <code>gcc</code> than as a retriever. Atlas compiles a folder of raw
-            papers and clippings into an interlinked markdown wiki, indexes it with hybrid
-            FTS5 BM25 + vector KNN fused by reciprocal rank, and lets knowledge decay:
-            every article carries an <span class="mono">importance × e^(−days/30)</span>
-            score and is archived once it falls below threshold.
-          </p>
-          <p class="chips mono">
-            <span>SQLite FTS5</span><span>Vector KNN</span><span>RRF</span>
-            <span>MCP server</span><span>uv</span><span>Gemini</span>
-          </p>
-        </div>
-        <div class="project__side">
-          <p class="project__metrics mono"><b>6</b>-stage pipeline · plugs into Claude Desktop, Cursor, VS&nbsp;Code</p>
-          <a class="project__link" href="https://github.com/AV-CSE31/atlas" target="_blank" rel="noopener noreferrer">Source <i>↗</i></a>
-        </div>
-      </article>
+    <article class="entry">
+      <div class="entry__rail">
+        <p class="mono">2019</p>
+        <dl class="facts mono">
+          <div><dt>Framework</dt><dd>PyTorch</dd></div>
+        </dl>
+      </div>
+      <div class="entry__body">
+        <h3>Adversarial Machine Learning</h3>
+        <p class="entry__sub">Attack notebooks from the M.Tech work at IIT Bhilai.</p>
+        <p>
+          Working implementations of FGSM and targeted attacks against ImageNet classifiers in
+          PyTorch, with the accompanying seminar material. This is where the interest in
+          verification started: if a three-pixel perturbation flips a confident prediction, the
+          confidence was never the thing to trust.
+        </p>
+        <p class="entry__links">
+          <a href="https://github.com/AV-CSE31/Adversarial-Machine-Learning" rel="noopener noreferrer" target="_blank">Source</a>
+        </p>
+      </div>
+    </article>
 
-      <article class="project" data-tags="security research" data-reveal>
-        <span class="project__no serif">05</span>
-        <div class="project__main">
-          <h3>GAMO&#8209;NIDS <span class="project__year mono">2026</span></h3>
-          <p class="project__thesis">
-            Intrusion detection where the attacks you most need to catch are under 1% of the
-            traffic. Fuzzy c-means clustering collapses redundant benign flows, a modified
-            GAMO three-player game synthesises minority samples on the class manifold, and a
-            Double DQN treats classification as a sequential decision with asymmetric penalties
-            by attack severity. Research code hardened into a package: CLI, pydantic config,
-            deterministic seeding across NumPy/TF/PyTorch, MLflow, Docker.
-          </p>
-          <p class="chips mono">
-            <span>UNSW-NB15</span><span>GAMO</span><span>Fuzzy c-means</span>
-            <span>DDQN</span><span>Optuna</span><span>MLflow</span>
-          </p>
-        </div>
-        <div class="project__side">
-          <p class="project__metrics mono"><b>49</b> pytest cases · ACSA / G-mean reporting</p>
-          <a class="project__link" href="https://github.com/AV-CSE31/gamo-nids" target="_blank" rel="noopener noreferrer">Source <i>↗</i></a>
-        </div>
-      </article>
+    <p class="footnote">
+      Earlier repositories include <a href="https://github.com/AV-CSE31/Coin554" rel="noopener noreferrer" target="_blank">Coin554</a>,
+      an altcoin forked from Bitcoin Core to work through consensus and the peer-to-peer layer,
+      and <a href="https://github.com/AV-CSE31/ML_Introduction" rel="noopener noreferrer" target="_blank">ML_Introduction</a>,
+      a talk given at IIT Bhilai in February 2019.
+    </p>
+  </section>
 
-      <article class="project" data-tags="research security" data-reveal>
-        <span class="project__no serif">06</span>
-        <div class="project__main">
-          <h3>Adversarial Machine Learning <span class="project__year mono">2019</span></h3>
-          <p class="project__thesis">
-            The origin of the thread everything else pulls on. Hands-on notebooks working
-            through FGSM and targeted attacks against ImageNet classifiers in PyTorch —
-            written alongside the M.Tech work on deep learning and adversarial ML at
-            IIT&nbsp;Bhilai, and still the clearest statement of why I care about verification.
-          </p>
-          <p class="chips mono">
-            <span>PyTorch</span><span>FGSM</span><span>Targeted attacks</span><span>ImageNet</span>
-          </p>
-        </div>
-        <div class="project__side">
-          <p class="project__metrics mono">Notebooks + talk deck</p>
-          <a class="project__link" href="https://github.com/AV-CSE31/Adversarial-Machine-Learning" target="_blank" rel="noopener noreferrer">Source <i>↗</i></a>
-        </div>
-      </article>
+  <!-- ══════════════════ EXPERIENCE ══════════════════ -->
+  <section id="experience">
+    <h2 class="label mono">Experience</h2>
 
-      <article class="project" data-tags="systems research" data-reveal>
-        <span class="project__no serif">07</span>
-        <div class="project__main">
-          <h3>Earlier ground <span class="project__year mono">2019</span></h3>
-          <p class="project__thesis">
-            Where the systems instinct came from — <b>Coin554</b>, an altcoin forked from
-            Bitcoin Core to learn consensus and the peer-to-peer layer from the inside;
-            <b>ml-serving</b>, model serving over Node.js; and <b>ML_Introduction</b>,
-            a talk on machine learning given at IIT&nbsp;Bhilai in February 2019.
-          </p>
-          <p class="chips mono">
-            <span>Bitcoin Core</span><span>C++</span><span>Node.js</span><span>Teaching</span>
-          </p>
-        </div>
-        <div class="project__side">
-          <p class="project__metrics mono">3 repositories</p>
-          <a class="project__link" href="https://github.com/AV-CSE31?tab=repositories" target="_blank" rel="noopener noreferrer">Browse <i>↗</i></a>
-        </div>
-      </article>
+    <!-- EDIT: add the start year for this role once confirmed. -->
+    <article class="entry">
+      <div class="entry__rail"><p class="mono">SigmaRed</p></div>
+      <div class="entry__body">
+        <h3>Data Scientist / AI Engineer</h3>
+        <p class="entry__sub">
+          <a href="https://www.sigmared.ai/" rel="noopener noreferrer" target="_blank">SigmaRed Technologies</a>, Toronto
+        </p>
+        <p>
+          SigmaRed builds an AI risk management platform for regulated enterprises, scoring AI
+          systems across bias, robustness, transparency, monitoring and regulatory compliance, and
+          suggesting mitigations. I work on the measurement side of that: adversarial robustness
+          testing, bias and fairness analysis, drift and outlier detection, and making a model's
+          decision explainable to a reviewer who never saw the training code.
+        </p>
+      </div>
+    </article>
 
-    </div>
-    <p class="projects__empty mono" id="projectsEmpty" hidden>No projects under that filter.</p>
-  </div>
-</section>
+    <!-- EDIT: confirm degree dates and specialisation. -->
+    <article class="entry">
+      <div class="entry__rail"><p class="mono">2018 — 2020</p></div>
+      <div class="entry__body">
+        <h3>M.Tech, Computer Science</h3>
+        <p class="entry__sub">Indian Institute of Technology Bhilai</p>
+        <p>
+          Deep learning and adversarial machine learning. Produced the attack work above and a
+          departmental seminar introducing machine learning in February 2019.
+        </p>
+      </div>
+    </article>
+  </section>
 
-<!-- ═══════════════════════════ 03 · TRAJECTORY ═══════════════════════════ -->
-<section id="path" class="section">
-  <div class="wrap">
-    <header class="section__head" data-reveal>
-      <p class="section__no"><span class="serif">03</span> <span class="mono">TRAJECTORY</span></p>
-      <h2 class="section__title">Attacks, then defenses, then proofs.</h2>
-    </header>
+  <!-- ══════════════════ TOOLS ══════════════════ -->
+  <section id="tools">
+    <h2 class="label mono">Tools I reach for</h2>
+    <dl class="tools">
+      <div><dt class="mono">Languages</dt><dd>Python, TypeScript, SQL</dd></div>
+      <div><dt class="mono">Machine learning</dt><dd>PyTorch, TensorFlow, scikit-learn, Optuna, MLflow</dd></div>
+      <div><dt class="mono">LLM and agents</dt><dd>LangGraph, LangChain, MCP, LiteLLM, Ollama, OpenAI Responses</dd></div>
+      <div><dt class="mono">Retrieval</dt><dd>ChromaDB, BM25, reciprocal rank fusion, cross-encoder reranking</dd></div>
+      <div><dt class="mono">Responsible AI</dt><dd>Adversarial robustness, fairness and bias analysis, drift and outlier detection, explainability, Presidio</dd></div>
+      <div><dt class="mono">Platform</dt><dd>FastAPI, Docker, GitHub Actions, SQLite, pytest, mypy, ruff</dd></div>
+    </dl>
+  </section>
 
-    <ol class="timeline">
-      <li class="tl" data-reveal>
-        <div class="tl__when mono">2026 <span class="dim">—</span> now</div>
-        <div class="tl__what">
-          <h3>Independent build — agent verification infrastructure</h3>
-          <p>
-            Designing and shipping the assurance layer autonomous agents are missing:
-            <a href="https://github.com/AV-CSE31/veridian" target="_blank" rel="noopener noreferrer">Veridian</a>
-            (published to PyPI),
-            <a href="https://github.com/AV-CSE31/loopright" target="_blank" rel="noopener noreferrer">LoopRight</a>,
-            <a href="https://github.com/AV-CSE31/atlas" target="_blank" rel="noopener noreferrer">Atlas</a> and
-            <a href="https://github.com/AV-CSE31/sovereign-mind" target="_blank" rel="noopener noreferrer">Sovereign-Mind</a>
-            — cryptographically signed evidence, replay-safe effects, bounded loops and
-            privacy-preserving retrieval, all under open licences.
-          </p>
-          <p class="chips mono"><span>Python</span><span>Cryptography</span><span>LangGraph</span><span>MCP</span><span>Next.js</span></p>
-        </div>
-      </li>
+  <footer>
+    <p class="mono">
+      <a href="mailto:ashishvish1994@gmail.com">ashishvish1994@gmail.com</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://github.com/AV-CSE31" rel="noopener noreferrer" target="_blank">github.com/AV-CSE31</a>
+    </p>
+    <p class="mono dim">
+      Source for this page at
+      <a href="https://github.com/AV-CSE31/AV-CSE31.github.io" rel="noopener noreferrer" target="_blank">AV-CSE31.github.io</a>
+    </p>
+  </footer>
 
-      <!-- EDIT: confirm the start year of the SigmaRed role and swap "20XX" below. -->
-      <li class="tl" data-reveal>
-        <div class="tl__when mono">SigmaRed</div>
-        <div class="tl__what">
-          <h3>Data Scientist / AI Engineer — <a href="https://www.sigmared.ai/" target="_blank" rel="noopener noreferrer">SigmaRed Technologies</a></h3>
-          <p>
-            AI risk management for regulated enterprises. SigmaRed assesses AI systems across
-            bias, robustness, transparency, monitoring and regulatory compliance, and issues
-            risk scores with automated mitigation. My work sits on the measurement side of
-            that: adversarial robustness, bias, drift and outlier detection, and making a
-            model's decision explainable to a reviewer who never saw the training code.
-          </p>
-          <p class="chips mono"><span>Adversarial AI</span><span>Bias &amp; fairness</span><span>Drift detection</span><span>XAI</span><span>MLOps</span></p>
-        </div>
-      </li>
-
-      <li class="tl" data-reveal>
-        <div class="tl__when mono">2018 <span class="dim">—</span> 2020</div>
-        <div class="tl__what">
-          <h3>M.Tech — Indian Institute of Technology, Bhilai</h3>
-          <p>
-            Deep learning and adversarial machine learning. The period that produced the
-            FGSM and targeted-attack work above, and a February 2019 departmental talk
-            introducing machine learning.
-          </p>
-          <p class="chips mono"><span>Deep learning</span><span>Adversarial ML</span><span>Research</span></p>
-        </div>
-      </li>
-    </ol>
-
-    <div class="capabilities" data-reveal>
-      <h3 class="capabilities__title mono">STACK</h3>
-      <dl class="cap-grid">
-        <div><dt class="mono">Languages</dt><dd>Python · TypeScript · SQL · C++ (Bitcoin Core)</dd></div>
-        <div><dt class="mono">ML</dt><dd>PyTorch · TensorFlow/Keras · scikit-learn · Optuna · MLflow</dd></div>
-        <div><dt class="mono">LLM &amp; agents</dt><dd>LangGraph · LangChain · MCP · LiteLLM · Mem0 · Ollama · OpenAI Responses</dd></div>
-        <div><dt class="mono">Retrieval</dt><dd>ChromaDB · BM25 · Reciprocal Rank Fusion · FlashRank · GraphRAG</dd></div>
-        <div><dt class="mono">Responsible AI</dt><dd>Adversarial robustness · fairness &amp; bias · drift &amp; outliers · XAI · Presidio</dd></div>
-        <div><dt class="mono">Platform</dt><dd>FastAPI · Docker · GitHub Actions · SQLite/WAL · Ed25519 · pytest · mypy --strict · ruff</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════ 04 · CONTACT ═══════════════════════════ -->
-<section id="contact" class="section section--contact">
-  <div class="wrap">
-    <p class="section__no" data-reveal><span class="serif">04</span> <span class="mono">CONTACT</span></p>
-    <h2 class="contact__pitch" data-reveal data-reveal-delay="1">
-      If you are building AI that has to be <em>right</em>, not just plausible — let's talk.
-    </h2>
-
-    <div class="contact__grid" data-reveal data-reveal-delay="2">
-      <a class="contact__card" href="mailto:ashishvish1994@gmail.com">
-        <span class="mono">EMAIL</span><b>ashishvish1994@gmail.com</b><i>↗</i>
-      </a>
-      <a class="contact__card" href="https://github.com/AV-CSE31" target="_blank" rel="noopener noreferrer">
-        <span class="mono">GITHUB</span><b>@AV-CSE31</b><i>↗</i>
-      </a>
-      <!-- EDIT: verify this LinkedIn slug is the right profile before publishing. -->
-      <a class="contact__card" href="https://www.linkedin.com/in/ashish-vishwakarma-aa594214a/" target="_blank" rel="noopener noreferrer">
-        <span class="mono">LINKEDIN</span><b>ashish-vishwakarma</b><i>↗</i>
-      </a>
-      <a class="contact__card" href="https://pypi.org/project/veridian-ai/" target="_blank" rel="noopener noreferrer">
-        <span class="mono">PYPI</span><b>veridian-ai</b><i>↗</i>
-      </a>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<footer class="foot">
-  <div class="wrap foot__inner">
-    <p class="mono">© <span id="year">2026</span> Ashish Vishwakarma</p>
-    <p class="mono dim">Built by hand · no framework · <a href="https://github.com/AV-CSE31/AV-CSE31.github.io" target="_blank" rel="noopener noreferrer">source</a></p>
-    <p class="mono dim foot__sig"><span class="status__dot"></span> verified &amp; shipped</p>
-  </div>
-</footer>
-
-<script src="assets/js/main.js" defer></script>
+</div>
 </body>
 </html>
